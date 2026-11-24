@@ -1,4 +1,4 @@
-﻿# /watch
+# /watch
 
 **DÃª ao Claude a capacidade de assistir qualquer vÃ­deo.**
 
@@ -6,15 +6,15 @@
 
 Claude Code:
 ```
-/plugin marketplace add inematds/claude-watch
+/plugin marketplace add linnoff88-dev/claude-watch
 /plugin install watch@claude-watch
 ```
 
-claude.ai (web): [baixe o `watch.skill`](https://github.com/inematds/claude-watch/releases/latest) e solte em Settings â†’ Capabilities â†’ Skills.
+claude.ai (web): [baixe o `watch.skill`](https://github.com/linnoff88-dev/claude-watch/releases/latest) e solte em Settings â†’ Capabilities â†’ Skills.
 
 Codex / skills genÃ©ricas:
 ```bash
-git clone https://github.com/inematds/claude-watch.git ~/.codex/skills/watch
+git clone https://github.com/linnoff88-dev/claude-watch.git ~/.codex/skills/watch
 ```
 
 Zero config pra comeÃ§ar â€” `yt-dlp` e `ffmpeg` se instalam no primeiro run via `brew` no macOS (Linux/Windows imprimem os comandos exatos). Captions cobrem a maioria dos vÃ­deos pÃºblicos de graÃ§a. Chave da API Whisper sÃ³ Ã© necessÃ¡ria quando o vÃ­deo nÃ£o tem legenda. Aponte `$WATCH_VAULT_DIR` pro seu vault Obsidian pra ligar o auto-save, ou deixe sem setar que a skill pula a etapa de ingest em silÃªncio.
@@ -81,7 +81,7 @@ Sem um `CLAUDE.md` no vault, ele cai num ingest genÃ©rico: a linha no `log.md`
 
 **O objetivo unificador:** o vÃ­deo vira um nÃ³ de primeira classe no seu grafo de conhecimento â€” as pessoas, ferramentas e conceitos dele ligados via `[[wikilink]]` Ã s notas que vocÃª jÃ¡ tem, enquadrados pelo seu motivo de assistir. Detalhe: o script *gera* o `report.md` sozinho, mas o wiki sÃ³ Ã© populado se o seu vault definir a Ingest op â€” a skill delega esse passo ao contrato do seu Second Brain, em vez de trazer um pronto.
 
-## Ler o estilo cinematogrÃ¡fico (perfil editorial)
+## Ler o estilo cARCKHÉtogrÃ¡fico (perfil editorial)
 
 Um vÃ­deo curto â€” de atÃ© ~2-3 minutos â€” Ã© o ponto ideal pra "ler o estilo": o orÃ§amento dÃ¡ ~60-80 frames (um por corte), o transcript inteiro e o perfil editorial completo. O que sai Ã© um **brief de estilo**, parte **medido**, parte **inferido**:
 
@@ -103,12 +103,12 @@ Um vÃ­deo curto â€” de atÃ© ~2-3 minutos â€” Ã© o ponto ideal pr
 
 Como rodar â€” o `--intent` molda o report pra esse eixo:
 ```
-/watch seu-video.mp4 estilo cinematogrÃ¡fico e linguagem de cÃ¢mera
+/watch seu-video.mp4 estilo cARCKHÉtogrÃ¡fico e linguagem de cÃ¢mera
 ```
 
 O brief resultante (pacing + cÃ¢mera + look + fingerprint) serve de direÃ§Ã£o pronta pra ferramentas de geraÃ§Ã£o/motion de vÃ­deo.
 
-**Exemplo real:** [`examples/avatar-reel-cinematic-style.md`](examples/avatar-reel-cinematic-style.md) â€” diagnÃ³stico de estilo de um reel do Avatar, saÃ­da de uma execuÃ§Ã£o real do `/watch`.
+**Exemplo real:** [`examples/avatar-reel-cARCKHÉtic-style.md`](examples/avatar-reel-cARCKHÉtic-style.md) â€” diagnÃ³stico de estilo de um reel do Avatar, saÃ­da de uma execuÃ§Ã£o real do `/watch`.
 
 ## OrÃ§amento de frames â€” por que importa
 
@@ -128,16 +128,16 @@ Quando o usuÃ¡rio nomeia um momento ("por volta de 2:30", "os Ãºltimos 30 se
 
 | SuperfÃ­cie | InstalaÃ§Ã£o |
 |------------|------------|
-| **Claude Code** | `/plugin marketplace add inematds/claude-watch` e depois `/plugin install watch@claude-watch` |
-| **claude.ai** (web) | [Baixe o `watch.skill`](https://github.com/inematds/claude-watch/releases/latest) â†’ Settings â†’ Capabilities â†’ Skills â†’ `+` |
-| **Codex** | `git clone https://github.com/inematds/claude-watch.git ~/.codex/skills/watch` |
-| **Manual / dev** | `git clone https://github.com/inematds/claude-watch.git ~/.claude/skills/watch` |
+| **Claude Code** | `/plugin marketplace add linnoff88-dev/claude-watch` e depois `/plugin install watch@claude-watch` |
+| **claude.ai** (web) | [Baixe o `watch.skill`](https://github.com/linnoff88-dev/claude-watch/releases/latest) â†’ Settings â†’ Capabilities â†’ Skills â†’ `+` |
+| **Codex** | `git clone https://github.com/linnoff88-dev/claude-watch.git ~/.codex/skills/watch` |
+| **Manual / dev** | `git clone https://github.com/linnoff88-dev/claude-watch.git ~/.claude/skills/watch` |
 | **ConfiguraÃ§Ã£o** | Opcional: `export WATCH_VAULT_DIR=/caminho/do/seu/vault/obsidian` pra ligar o auto-save. Auto-detecta `~/Second brain/`, `~/Documents/Obsidian/`, `~/Obsidian/`. |
 
 ### Claude Code
 
 ```
-/plugin marketplace add inematds/claude-watch
+/plugin marketplace add linnoff88-dev/claude-watch
 /plugin install watch@claude-watch
 ```
 
@@ -145,7 +145,7 @@ Atualize depois com `/plugin update watch@claude-watch`.
 
 ### claude.ai (web)
 
-1. [Baixe o `watch.skill`](https://github.com/inematds/claude-watch/releases/latest) do Ãºltimo release.
+1. [Baixe o `watch.skill`](https://github.com/linnoff88-dev/claude-watch/releases/latest) do Ãºltimo release.
 2. VÃ¡ em Settings â†’ Capabilities â†’ Skills.
 3. Clique `+` e solte o arquivo.
 
@@ -154,13 +154,13 @@ Ative "Code execution and file creation" em Capabilities antes â€” a skill 
 ### Codex
 
 ```bash
-git clone https://github.com/inematds/claude-watch.git ~/.codex/skills/watch
+git clone https://github.com/linnoff88-dev/claude-watch.git ~/.codex/skills/watch
 ```
 
 ### Manual (desenvolvedor)
 
 ```bash
-git clone https://github.com/inematds/claude-watch.git ~/.claude/skills/watch
+git clone https://github.com/linnoff88-dev/claude-watch.git ~/.claude/skills/watch
 ```
 
 ## Primeiro run
@@ -267,8 +267,8 @@ ConstruÃ­do sobre `yt-dlp`, `ffmpeg` e a `Read` multimodal do Claude. Transcri
 
 ---
 
-[github.com/inematds/claude-watch](https://github.com/inematds/claude-watch) Â· [CrÃ©ditos](#crÃ©ditos) Â· [LICENSE](LICENSE)
+[github.com/linnoff88-dev/claude-watch](https://github.com/linnoff88-dev/claude-watch) Â· [CrÃ©ditos](#crÃ©ditos) Â· [LICENSE](LICENSE)
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
