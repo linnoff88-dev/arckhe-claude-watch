@@ -162,7 +162,7 @@ First, answer the user's question in chat citing timestamps.
 Then, **fill in the pending markers in `report.md` using the Edit tool**. Walk every `<!-- pending Claude fill: ... -->` in order:
 - **TL;DR** â€” 3-5 bullets through the lens of the user's intent (read from the frontmatter)
 - **Key moments** â€” 5-10 timestamped bullets
-- **Hook microscope interpretation** â€” frame-by-frame: visual change Ã— what's said; identify the hook pattern (question, contrarian claim, in-medias-res, demo-first, etc.)
+- **Hook microscope interpretation** â€” frame-by-frame: visual change ê— what's said; identify the hook pattern (question, contrarian claim, in-medias-res, demo-first, etc.)
 - **Editorial profile fingerprint** â€” one-line style summary inferred from pacing numbers + hero frames
 - **Quotable moments** â€” top 3-5 punchy, standalone lines from the transcript
 - **Entities mentioned** â€” people, companies, tools, places â€” formatted to match wiki/entities/ slugs (kebab-case, lowercase). Use `[[wikilink]]` style.
