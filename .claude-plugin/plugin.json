@@ -5,8 +5,8 @@
   "author": {
     "name": "linnoff88-dev"
   },
-  "homepage": "https://github.com/linnoff88-dev/claude-watch",
-  "repository": "https://github.com/linnoff88-dev/claude-watch",
+  "homepage": "https://github.com/linnoff88-dev/arckhe-claude-watch",
+  "repository": "https://github.com/linnoff88-dev/arckhe-claude-watch",
   "license": "MIT",
   "keywords": ["video", "watch", "youtube", "vimeo", "tiktok", "transcription", "whisper", "yt-dlp", "ffmpeg", "multimodal", "frames", "obsidian", "second-brain", "hook-microscope"]
 }

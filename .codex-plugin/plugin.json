@@ -2,7 +2,7 @@
   "name": "watch",
   "version": "0.4.1",
   "description": "Let Claude (or Codex) watch a video â€” scene-change frames + transcript + structured report, with a 0-10s hook microscope and optional Obsidian auto-save.",
-  "repository": "https://github.com/linnoff88-dev/claude-watch",
+  "repository": "https://github.com/linnoff88-dev/arckhe-claude-watch",
   "author": "linnoff88-dev",
   "license": "MIT"
 }
