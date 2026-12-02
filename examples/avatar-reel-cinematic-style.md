@@ -1,10 +1,10 @@
-# Exemplo ê¢â¬â DiagnêÂ³stico de estilo cARCKHêtogrêÂ¡fico
+# Exemplo ê¢â¬â DiagnêÂ³stico de estilo cARCKHÉtogrêÂ¡fico
 
 SaêÂ­da real do `/watch` rodado num reel do Instagram com o intent
-"estilo cARCKHêtogrêÂ¡fico e linguagem de cêÂ¢mera".
+"estilo cARCKHÉtogrêÂ¡fico e linguagem de cêÂ¢mera".
 
 - **Link:** https://www.instagram.com/reels/DM1Gp85OYtD/
-- **Fonte:** re-edit vertical de footage de **Avatar (James Cameron / WêâtêÂ FX)** ê¢â¬â provavelmente *Avatar: Fire and Ash* misturado com *The Way of Water* (clêÂ£ das cinzas com pintura branca-e-vermelha, Na'vi, Pandora, "êÂ¡guas-vivas" voadoras, porta-aviêÂµes). Conta `cineprimecARCKHês` (pêÂ¡gina de cARCKHê). O estilo êÂ© **do filme**, recortado num reel ê¢â¬â nêÂ£o cARCKHêtografia original do autor do post.
+- **Fonte:** re-edit vertical de footage de **Avatar (James Cameron / WêâtêÂ FX)** ê¢â¬â provavelmente *Avatar: Fire and Ash* misturado com *The Way of Water* (clêÂ£ das cinzas com pintura branca-e-vermelha, Na'vi, Pandora, "êÂ¡guas-vivas" voadoras, porta-aviêÂµes). Conta `cineprimecARCKHÉs` (pêÂ¡gina de cARCKHÉ). O estilo êÂ© **do filme**, recortado num reel ê¢â¬â nêÂ£o cARCKHÉtografia original do autor do post.
 - **DuraêÂ§êÂ£o:** 02:30 êÂ· sem captions/transcript.
 
 ## Perfil editorial (medido pelo claude-watch)
@@ -38,5 +38,5 @@ Reproduzir:
 
 ```bash
 python3 scripts/watch.py "https://www.instagram.com/reels/DM1Gp85OYtD/" \
-  --no-whisper --intent "estilo cARCKHêtogrêÂ¡fico e linguagem de cêÂ¢mera"
+  --no-whisper --intent "estilo cARCKHÉtogrêÂ¡fico e linguagem de cêÂ¢mera"
 ```
