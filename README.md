@@ -83,7 +83,7 @@ Sem um `CLAUDE.md` no vault, ele cai num ingest genérico: a linha no `log.md` m
 
 **O objetivo unificador:** o vídeo vira um nó de primeira classe no seu grafo de conhecimento — as pessoas, ferramentas e conceitos dele ligados via `[[wikilink]]` às notas que você já tem, enquadrados pelo seu motivo de assistir. Detalhe: o script *gera* o `report.md` sozinho, mas o wiki só é populado se o seu vault definir a Ingest op — a skill delega esse passo ao contrato do seu Second Brain, em vez de trazer um pronto.
 
-## Ler o estilo carckhetográfico (perfil editorial)
+## Ler o estilo cinematográfico (perfil editorial)
 
 Um vídeo curto — de até ~2-3 minutos — é o ponto ideal pra "ler o estilo": o orçamento dá ~60-80 frames (um por corte), o transcript inteiro e o perfil editorial completo. O que sai é um **brief de estilo**, parte **medido**, parte **inferido**:
 
@@ -105,7 +105,7 @@ Um vídeo curto — de até ~2-3 minutos — é o ponto ideal pra "ler o estilo"
 
 Como rodar — o `--intent` molda o report pra esse eixo:
 ```
-/watch seu-video.mp4 estilo carckhetográfico e linguagem de câmera
+/watch seu-video.mp4 estilo cinematográfico e linguagem de câmera
 ```
 
 O brief resultante (pacing + câmera + look + fingerprint) serve de direção pronta pra ferramentas de geração/motion de vídeo.
