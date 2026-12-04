@@ -1,25 +1,24 @@
 <!DOCTYPE html>
 
-<!-- Landing + guia do claude-watch êÂ· padrao ARCKHÉ (projetos-landing-guia). CSS do template, conteudo real. -->
+<!-- Landing + guia do claude-watch · padrao ARCKHÉ AI (projetos-landing-guia). CSS do template, conteudo real. -->
 <html lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>claude-watch ê¢â¬â DêÂª ao Claude a capacidade de assistir vêÂ­deo</title>
-<meta content="Skill /watch: cole uma URL ou arquivo local e o Claude baixa (yt-dlp), extrai frames por corte de cena, microscopa o hook 0-10s, transcreve por captions ou Whisper (Groq/OpenAI) e emite um report.md estruturado ê¢â¬â com auto-save opcional no Obsidian." name="description"/>
+<title>claude-watch — Dê ao Claude a capacidade de assistir vídeo</title>
+<meta content="Skill /watch: cole uma URL ou arquivo local e o Claude baixa (yt-dlp), extrai frames por corte de cena, microscopa o hook 0-10s, transcreve por captions ou Whisper (Groq/OpenAI) e emite um report.md estruturado — com auto-save opcional no Obsidian." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -39,13 +38,13 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -74,7 +73,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -85,106 +84,105 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-claude-watch/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-claude-watch/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-claude-watch/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<link href="https://inematds.github.io/claude-watch/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/claude-watch/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/claude-watch/es/" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav><div class="wrap">
-<a class="brand" href="#top"><span class="emoji">ê°Å¸Å½Â¬</span> claude-watch</a>
+<a class="brand" href="#top"><span class="emoji">🎬</span> claude-watch</a>
 <span class="sep">|</span>
-<a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="inema" href="https://linnoff88-dev.github.io/arckhe-claude-watch" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 <div class="links">
-<a class="sec" href="#oque">O que êÂ©</a>
+<a class="sec" href="#oque">O que é</a>
 <a class="sec" href="#fluxo">Como funciona</a>
 <a class="sec" href="#obsidian">Obsidian</a>
-<a class="sec" href="#pre">PrêÂ©-requisitos</a>
+<a class="sec" href="#pre">Pré-requisitos</a>
 <a class="sec" href="#guia">Guia de uso</a>
 <a class="sec" href="#exemplos">Exemplos</a>
 <a class="sec" href="#roadmap">Roadmap</a>
-<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">ê°Å¸Åâ¢</button>
-<a class="btn" href="https://github.com/linnoff88-dev/arckhe-claude-watch" rel="noopener" target="_blank">GitHub</a>
+<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/claude-watch" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
 <div class="glow"></div>
 <div class="wrap">
 <div>
-<span class="chip">Skill /watch êÂ· Claude Code êÂ· Codex êÂ· claude.ai</span>
-<h1>DêÂª ao Claude olhos para <span class="amb">assistir vêÂ­deo</span></h1>
-<p class="lead">Cole uma URL ou um arquivo local. O Claude baixa, extrai frames por corte de cena, transcreve e responde tendo de fato <em>visto</em> e <em>ouvido</em> o vêÂ­deo.</p>
+<span class="chip">Skill /watch · Claude Code · Codex · claude.ai</span>
+<h1>Dê ao Claude olhos para <span class="amb">assistir vídeo</span></h1>
+<p class="lead">Cole uma URL ou um arquivo local. O Claude baixa, extrai frames por corte de cena, transcreve e responde tendo de fato <em>visto</em> e <em>ouvido</em> o vídeo.</p>
 <div class="cta">
-<a class="btn" href="#guia">ComeêÂ§ar o guia</a>
-<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-claude-watch" rel="noopener" target="_blank">Ver no GitHub</a>
+<a class="btn" href="#guia">Começar o guia</a>
+<a class="btn ghost" href="https://github.com/inematds/claude-watch" rel="noopener" target="_blank">Ver no GitHub</a>
 </div>
 </div>
 <figure style="padding:0;background:#0a0a0e">
-<pre style="margin:0;border:0;border-radius:0;font-size:.8rem"><span class="k">/watch</span> <span class="s">https://youtu.be/ê¢â¬Â¦</span> <span class="c">"qual o gancho?"</span>
-<span class="c">[watch] baixando via yt-dlpê¢â¬Â¦</span>
-<span class="c">[watch] frames por corte de cena (1 por shot)ê¢â¬Â¦</span>
-<span class="c">[watch] microscêÂ³pio do hook nos primeiros 10sê¢â¬Â¦</span>
+<pre style="margin:0;border:0;border-radius:0;font-size:.8rem"><span class="k">/watch</span> <span class="s">https://youtu.be/…</span> <span class="c">"qual o gancho?"</span>
+<span class="c">[watch] baixando via yt-dlp…</span>
+<span class="c">[watch] frames por corte de cena (1 por shot)…</span>
+<span class="c">[watch] microscópio do hook nos primeiros 10s…</span>
 <span class="c">[watch] transcrito via Groq whisper-large-v3</span>
 
-<span class="amb"># watch: relatêÂ³rio do vêÂ­deo</span>
+<span class="amb"># watch: relatório do vídeo</span>
 - Frames:  47 @ scene-change
-- Hook 0-10s:  pergunta direta + corte rêÂ¡pido
+- Hook 0-10s:  pergunta direta + corte rápido
 - Transcript:  via captions
-- report.md pronto para ingest <span class="s">ê¢Åâ</span></pre>
+- report.md pronto para ingest <span class="s">✓</span></pre>
 </figure>
 </div>
 </header>
 <section id="oque"><div class="wrap">
-<span class="chip">O que êÂ©</span>
-<h2>O Claude nêÂ£o tem entrada de vêÂ­deo. Esta skill dêÂ¡ uma a ele.</h2>
-<p class="sub">Um script Python baixa o vêÂ­deo, vira frames JPEG (um por shot detectado), pega um transcript com timestamp (captions primeiro, Whisper como fallback) e entrega tudo pro Claude <code>Read</code> ler como imagem. Ele responde olhando o que estêÂ¡ na tela e ouvindo o que foi dito.</p>
+<span class="chip">O que é</span>
+<h2>O Claude não tem entrada de vídeo. Esta skill dá uma a ele.</h2>
+<p class="sub">Um script Python baixa o vídeo, vira frames JPEG (um por shot detectado), pega um transcript com timestamp (captions primeiro, Whisper como fallback) e entrega tudo pro Claude <code>Read</code> ler como imagem. Ele responde olhando o que está na tela e ouvindo o que foi dito.</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸Å½Å¾ê¯Â¸Â Frames por corte de cena</h3><p>Um frame por shot detectado via <code>ffmpeg select=gt(scene,ê¢â¬Â¦)</code>, nêÂ£o um tick fixo a cada N segundos. O custo de token fica plano em vêÂ­deo longo, porque o nêÂºmero de frames êÂ© limitado pelos cortes, nêÂ£o pela duraêÂ§êÂ£o.</p></div>
-<div class="card"><h3>ê°Å¸âÂ¬ MicroscêÂ³pio do hook 0-10s</h3><p>Passada densa a 2 fps + transcript Whisper word-level nos primeiros 10 segundos ê¢â¬â onde todo vêÂ­deo ganha ou perde a atenêÂ§êÂ£o. O relatêÂ³rio diz o que estava na tela conforme cada palavra caêÂ­a.</p></div>
-<div class="card"><h3>ê°Å¸âÂ report.md + Obsidian</h3><p>RelatêÂ³rio de esquema fixo (TL;DR, momentos-chave, hook, perfil editorial com motion e movimento de cêÂ¢mera, citaêÂ§êÂµes, entidades, conceitos, transcript) com marcadores que o Claude preenche. Auto-save opcional no seu vault Obsidian.</p></div>
+<div class="card"><h3>🎞️ Frames por corte de cena</h3><p>Um frame por shot detectado via <code>ffmpeg select=gt(scene,…)</code>, não um tick fixo a cada N segundos. O custo de token fica plano em vídeo longo, porque o número de frames é limitado pelos cortes, não pela duração.</p></div>
+<div class="card"><h3>🔬 Microscópio do hook 0-10s</h3><p>Passada densa a 2 fps + transcript Whisper word-level nos primeiros 10 segundos — onde todo vídeo ganha ou perde a atenção. O relatório diz o que estava na tela conforme cada palavra caía.</p></div>
+<div class="card"><h3>📝 report.md + Obsidian</h3><p>Relatório de esquema fixo (TL;DR, momentos-chave, hook, perfil editorial com motion e movimento de câmera, citações, entidades, conceitos, transcript) com marcadores que o Claude preenche. Auto-save opcional no seu vault Obsidian.</p></div>
 </div>
 </div></section>
 <section id="fluxo"><div class="wrap">
 <span class="chip">Como funciona</span>
-<h2>Da URL êÂ  resposta, em um pipeline</h2>
-<p class="sub">Pura ffmpeg + yt-dlp + stdlib. SêÂ³ o êÂ¡udio extraêÂ­do sai pra rede (Groq/OpenAI), e apenas quando faltam legendas e o Whisper nêÂ£o estêÂ¡ desligado.</p>
+<h2>Da URL à resposta, em um pipeline</h2>
+<p class="sub">Pura ffmpeg + yt-dlp + stdlib. Só o áudio extraído sai pra rede (Groq/OpenAI), e apenas quando faltam legendas e o Whisper não está desligado.</p>
 <div class="flow">
-<span>URL ou arquivo</span><span class="arr">ê¢â â</span>
-<span>yt-dlp baixa</span><span class="arr">ê¢â â</span>
-<span>ffmpeg: frames por cena</span><span class="arr">ê¢â â</span>
-<span>pacing + motion + cêÂ¢mera</span><span class="arr">ê¢â â</span>
-<span>captions / Whisper</span><span class="arr">ê¢â â</span>
-<span>Claude lêÂª cada frame</span><span class="arr">ê¢â â</span>
-<span>resposta + report.md</span><span class="arr">ê¢â â</span>
+<span>URL ou arquivo</span><span class="arr">→</span>
+<span>yt-dlp baixa</span><span class="arr">→</span>
+<span>ffmpeg: frames por cena</span><span class="arr">→</span>
+<span>pacing + motion + câmera</span><span class="arr">→</span>
+<span>captions / Whisper</span><span class="arr">→</span>
+<span>Claude lê cada frame</span><span class="arr">→</span>
+<span>resposta + report.md</span><span class="arr">→</span>
 <span>Obsidian (opcional)</span>
 </div>
 </div></section>
 <section id="obsidian"><div class="wrap">
 <span class="chip">Objetivo final</span>
-<h2>O vêÂ­deo vira uma nota conectada no seu Obsidian</h2>
-<p class="sub">O <code>/watch</code> nêÂ£o para na resposta. O alvo êÂ© transformar o vêÂ­deo num nêÂ³ de conhecimento estruturado no seu Second Brain ê¢â¬â enquadrado pelo <em>porquêÂª</em> vocêÂª assistiu (o <code>--intent</code>). Ele grava em duas camadas.</p>
+<h2>O vídeo vira uma nota conectada no seu Obsidian</h2>
+<p class="sub">O <code>/watch</code> não para na resposta. O alvo é transformar o vídeo num nó de conhecimento estruturado no seu Second Brain — enquadrado pelo <em>porquê</em> você assistiu (o <code>--intent</code>). Ele grava em duas camadas.</p>
 <div class="grid g2">
-<div class="card"><h3>ê°Å¸ââ report.md (sempre)</h3><p>Artefato de esquema fixo em <code>raw/watched/&lt;slug&gt;/</code> + as hero frames: TL;DR pela lente do intent, momentos-chave, microscêÂ³pio do hook 0-10s, perfil editorial, citaêÂ§êÂµes, <strong>entidades</strong> como <code>[[wikilinks]]</code>, conceitos e o transcript completo.</p></div>
-<div class="card"><h3>ê°Å¸Â§Â  IngestêÂ£o no wiki (com consentimento)</h3><p>Se o vault tem um <code>CLAUDE.md</code> com uma Ingest op, ela roda e grava/atualiza <code>wiki/entities/</code> (pessoas, empresas, ferramentas), <code>wiki/concepts/</code> (frameworks), <code>wiki/sources/</code> (a pêÂ¡gina do vêÂ­deo) e uma linha no <code>log.md</code>.</p></div>
+<div class="card"><h3>📄 report.md (sempre)</h3><p>Artefato de esquema fixo em <code>raw/watched/&lt;slug&gt;/</code> + as hero frames: TL;DR pela lente do intent, momentos-chave, microscópio do hook 0-10s, perfil editorial, citações, <strong>entidades</strong> como <code>[[wikilinks]]</code>, conceitos e o transcript completo.</p></div>
+<div class="card"><h3>🧠 Ingestão no wiki (com consentimento)</h3><p>Se o vault tem um <code>CLAUDE.md</code> com uma Ingest op, ela roda e grava/atualiza <code>wiki/entities/</code> (pessoas, empresas, ferramentas), <code>wiki/concepts/</code> (frameworks), <code>wiki/sources/</code> (a página do vídeo) e uma linha no <code>log.md</code>.</p></div>
 </div>
-<p class="sub" style="margin-top:20px">O objetivo unificador: o vêÂ­deo vira um nêÂ³ de primeira classe no seu grafo de conhecimento ê¢â¬â pessoas, ferramentas e conceitos ligados via <code>[[wikilink]]</code> êÂ s notas que vocêÂª jêÂ¡ tem. Detalhe honesto: o <code>report.md</code> o script gera sozinho; o wiki sêÂ³ êÂ© populado se o seu vault definir a Ingest op ê¢â¬â a skill delega esse passo ao contrato do seu Second Brain, nêÂ£o traz uma pronta.</p>
+<p class="sub" style="margin-top:20px">O objetivo unificador: o vídeo vira um nó de primeira classe no seu grafo de conhecimento — pessoas, ferramentas e conceitos ligados via <code>[[wikilink]]</code> às notas que você já tem. Detalhe honesto: o <code>report.md</code> o script gera sozinho; o wiki só é populado se o seu vault definir a Ingest op — a skill delega esse passo ao contrato do seu Second Brain, não traz uma pronta.</p>
 </div></section>
 <section id="pre"><div class="wrap">
-<span class="chip">PrêÂ©-requisitos</span>
-<h2>Quase zero config pra comeêÂ§ar</h2>
-<p class="sub">No primeiro <code>/watch</code> o preflight checa tudo. No macOS instala sozinho via brew; no Linux/Windows imprime os comandos exatos. Captions cobrem a maioria dos vêÂ­deos pêÂºblicos de graêÂ§a ê¢â¬â a chave Whisper sêÂ³ êÂ© necessêÂ¡ria quando o vêÂ­deo nêÂ£o tem legenda.</p>
+<span class="chip">Pré-requisitos</span>
+<h2>Quase zero config pra começar</h2>
+<p class="sub">No primeiro <code>/watch</code> o preflight checa tudo. No macOS instala sozinho via brew; no Linux/Windows imprime os comandos exatos. Captions cobrem a maioria dos vídeos públicos de graça — a chave Whisper só é necessária quando o vídeo não tem legenda.</p>
 <div class="grid g2">
-<div class="card"><h3>ffmpeg + yt-dlp</h3><p>Download, extraêÂ§êÂ£o de frames e do êÂ¡udio. Instalados no 1êÂº run.</p><pre><span class="c"># macOS (automêÂ¡tico)</span>
+<div class="card"><h3>ffmpeg + yt-dlp</h3><p>Download, extração de frames e do áudio. Instalados no 1º run.</p><pre><span class="c"># macOS (automático)</span>
 <span class="k">brew install</span> ffmpeg yt-dlp
 <span class="c"># Linux</span>
 <span class="k">sudo apt install</span> ffmpeg
 <span class="k">pipx install</span> yt-dlp</pre></div>
-<div class="card"><h3>Chave Whisper (opcional)</h3><p>SêÂ³ para vêÂ­deos sem legenda. Groq preferido (mais barato/rêÂ¡pido) ou OpenAI.</p><pre><span class="c"># ~/.config/watch/.env (chmod 600)</span>
-GROQ_API_KEY=<span class="s">ê¢â¬Â¦</span>   <span class="c"># console.groq.com/keys</span>
-OPENAI_API_KEY=<span class="s">ê¢â¬Â¦</span> <span class="c"># platform.openai.com</span></pre></div>
+<div class="card"><h3>Chave Whisper (opcional)</h3><p>Só para vídeos sem legenda. Groq preferido (mais barato/rápido) ou OpenAI.</p><pre><span class="c"># ~/.config/watch/.env (chmod 600)</span>
+GROQ_API_KEY=<span class="s">…</span>   <span class="c"># console.groq.com/keys</span>
+OPENAI_API_KEY=<span class="s">…</span> <span class="c"># platform.openai.com</span></pre></div>
 </div>
 </div></section>
 <section id="guia"><div class="wrap">
-<span class="chip">Guia de uso êÂ· passo a passo</span>
+<span class="chip">Guia de uso · passo a passo</span>
 <h2>Instalar e assistir</h2>
-<p class="sub">Comandos reais. No Claude Code êÂ© plugin; no Codex/claude.ai êÂ© skill. Depois de instalado, o fluxo êÂ© sêÂ³ <code>/watch &lt;url-ou-arquivo&gt; [pergunta]</code>.</p>
+<p class="sub">Comandos reais. No Claude Code é plugin; no Codex/claude.ai é skill. Depois de instalado, o fluxo é só <code>/watch &lt;url-ou-arquivo&gt; [pergunta]</code>.</p>
 <div class="step"><div class="b">1</div><div>
 <h3>Instalar no Claude Code</h3>
 <p>Adicione o marketplace e instale o plugin <code>watch</code>. (Dois comandos separados.)</p>
@@ -193,59 +191,59 @@ OPENAI_API_KEY=<span class="s">ê¢â¬Â¦</span> <span class="c"># platform.
 </div></div>
 <div class="step"><div class="b">2</div><div>
 <h3>Preflight no primeiro run</h3>
-<p>Instala deps ausentes e cria <code>~/.config/watch/.env</code>. Idempotente ê¢â¬â seguro re-rodar.</p>
+<p>Instala deps ausentes e cria <code>~/.config/watch/.env</code>. Idempotente — seguro re-rodar.</p>
 <pre><span class="k">python3</span> "$CLAUDE_PLUGIN_ROOT/scripts/setup.py"</pre>
 </div></div>
 <div class="step"><div class="b">3</div><div>
-<h3>Assistir um vêÂ­deo</h3>
-<p>URL (YouTube, Vimeo, TikTok, Xê¢â¬Â¦ tudo que o yt-dlp suporta) ou caminho local. A pergunta vira o intent do relatêÂ³rio.</p>
+<h3>Assistir um vídeo</h3>
+<p>URL (YouTube, Vimeo, TikTok, X… tudo que o yt-dlp suporta) ou caminho local. A pergunta vira o intent do relatório.</p>
 <pre><span class="k">/watch</span> <span class="s">https://youtu.be/dQw4w9WgXcQ</span> <span class="c"># o que acontece aos 30s?</span></pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
-<h3>Focar numa seêÂ§êÂ£o (mais denso, menos token)</h3>
-<p><code>--start</code> / <code>--end</code> em <code>SS</code>, <code>MM:SS</code> ou <code>HH:MM:SS</code>. O transcript êÂ© filtrado pra mesma janela.</p>
+<h3>Focar numa seção (mais denso, menos token)</h3>
+<p><code>--start</code> / <code>--end</code> em <code>SS</code>, <code>MM:SS</code> ou <code>HH:MM:SS</code>. O transcript é filtrado pra mesma janela.</p>
 <pre><span class="k">/watch</span> <span class="s">"$URL"</span> --start <span class="k">2:15</span> --end <span class="k">2:45</span></pre>
 </div></div>
 <div class="step"><div class="b">5</div><div>
 <h3>Auto-save no Obsidian (opcional)</h3>
-<p>Aponte pro vault e o report.md vira uma entrada conectada. Sem isso, a etapa de ingest êÂ© pulada em silêÂªncio.</p>
+<p>Aponte pro vault e o report.md vira uma entrada conectada. Sem isso, a etapa de ingest é pulada em silêncio.</p>
 <pre><span class="k">export</span> WATCH_VAULT_DIR=<span class="s">/caminho/do/seu/vault</span></pre>
 </div></div>
 </div></section>
 <section id="exemplos"><div class="wrap">
 <span class="chip">Exemplos</span>
 <h2>Pra que as pessoas usam</h2>
-<p class="sub">O mesmo vêÂ­deo, lentes diferentes ê¢â¬â o <code>--intent</code> molda o TL;DR e as seêÂ§êÂµes do relatêÂ³rio.</p>
+<p class="sub">O mesmo vídeo, lentes diferentes — o <code>--intent</code> molda o TL;DR e as seções do relatório.</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸ÂªÂ Analisar conteêÂºdo alheio</h3><p>"que gancho ele abriu?" ê¢â¬â o Claude olha os primeiros frames, lêÂª o transcript de abertura e quebra a estrutura. Vale pra ad creative, intro de podcast, lanêÂ§amento de concorrente.</p></div>
-<div class="card"><h3>ê°Å¸ÂÅ¾ Diagnosticar bug por vêÂ­deo</h3><p>Mandam um screen recording quebrado. <code>/watch bug.mov o que estêÂ¡ errado?</code> ê¢â¬â ele acha o frame onde o problema aparece e descreve a causa.</p></div>
-<div class="card"><h3>ê¢ÂÂ© Resumir vêÂ­deo longo</h3><p><code>/watch &lt;url&gt; resume isso</code> ê¢â¬â estrutura, momentos-chave, o que foi dito e mostrado. Mais rêÂ¡pido que assistir em 2x.</p></div>
+<div class="card"><h3>🪝 Analisar conteúdo alheio</h3><p>"que gancho ele abriu?" — o Claude olha os primeiros frames, lê o transcript de abertura e quebra a estrutura. Vale pra ad creative, intro de podcast, lançamento de concorrente.</p></div>
+<div class="card"><h3>🐞 Diagnosticar bug por vídeo</h3><p>Mandam um screen recording quebrado. <code>/watch bug.mov o que está errado?</code> — ele acha o frame onde o problema aparece e descreve a causa.</p></div>
+<div class="card"><h3>⏩ Resumir vídeo longo</h3><p><code>/watch &lt;url&gt; resume isso</code> — estrutura, momentos-chave, o que foi dito e mostrado. Mais rápido que assistir em 2x.</p></div>
 </div>
 </div></section>
 <section id="roadmap"><div class="wrap">
 <span class="chip">Roadmap</span>
-<h2>VersêÂµes e origem</h2>
-<p class="sub">Fork de <a href="https://github.com/bradautomates/claude-video" rel="noopener" target="_blank">claude-video</a> de Bradley Bonanno (MIT) ê¢â¬â o pipeline yt-dlp + ffmpeg + Whisper êÂ© dele e roda sem mudanêÂ§a.</p>
-<div class="phase"><div class="tag">v0.4.1</div><div class="d"><strong>Atual</strong><span>ClassificaêÂ§êÂ£o de <strong>movimento de cêÂ¢mera</strong> por shot (pan / tilt / zoom / estêÂ¡tico / handheld) via ffmpeg <code>vidstabdetect</code>, sem opencv. Antes: motion por shot (signalstats), frames por corte de cena, microscêÂ³pio do hook 0-10s, report.md e auto-save no Obsidian.</span></div></div>
+<h2>Versões e origem</h2>
+<p class="sub">Fork de <a href="https://github.com/bradautomates/claude-video" rel="noopener" target="_blank">claude-video</a> de Bradley Bonanno (MIT) — o pipeline yt-dlp + ffmpeg + Whisper é dele e roda sem mudança.</p>
+<div class="phase"><div class="tag">v0.4.1</div><div class="d"><strong>Atual</strong><span>Classificação de <strong>movimento de câmera</strong> por shot (pan / tilt / zoom / estático / handheld) via ffmpeg <code>vidstabdetect</code>, sem opencv. Antes: motion por shot (signalstats), frames por corte de cena, microscópio do hook 0-10s, report.md e auto-save no Obsidian.</span></div></div>
 <div class="phase"><div class="tag">Base</div><div class="d"><strong>claude-video (Bradley Bonanno)</strong><span>Download yt-dlp + captions, frames ffmpeg com fps auto-escalado, backends Groq/OpenAI Whisper, modo focado <code>--start/--end</code> e o hook de SessionStart.</span></div></div>
-<div class="phase"><div class="tag">PrêÂ³ximo</div><div class="d"><strong>Mais mêÂ©tricas e plataformas</strong><span>RazêÂ£o talking-head (detecêÂ§êÂ£o opcional de rosto), cobertura de mais fontes e refinos da operaêÂ§êÂ£o de ingest no Second Brain.</span></div></div>
+<div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Mais métricas e plataformas</strong><span>Razão talking-head (detecção opcional de rosto), cobertura de mais fontes e refinos da operação de ingest no Second Brain.</span></div></div>
 </div></section>
 <footer>
 <div class="wrap">
-<div class="pill">yt-dlp</div><div class="pill">ffmpeg</div><div class="pill">Whisper êÂ· Groq/OpenAI</div><div class="pill">Python stdlib</div><div class="pill">Obsidian</div>
-<p style="margin-top:18px">claude-watch êÂ· MIT, construêÂ­do sobre claude-video de Bradley Bonanno êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-claude-watch">github.com/linnoff88-dev/arckhe-claude-watch</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+<div class="pill">yt-dlp</div><div class="pill">ffmpeg</div><div class="pill">Whisper · Groq/OpenAI</div><div class="pill">Python stdlib</div><div class="pill">Obsidian</div>
+<p style="margin-top:18px">claude-watch · MIT, construído sobre claude-video de Bradley Bonanno ·
+      <a href="https://github.com/inematds/claude-watch">github.com/linnoff88-dev/claude-watch</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-claude-watch">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>
   (function(){
     var KEY='claude-watch-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();
