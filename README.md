@@ -110,7 +110,7 @@ Como rodar — o `--intent` molda o report pra esse eixo:
 
 O brief resultante (pacing + câmera + look + fingerprint) serve de direção pronta pra ferramentas de geração/motion de vídeo.
 
-**Exemplo real:** [`https://linnoff88-dev.github.io/arckhe-claude-watch/`](https://linnoff88-dev.github.io/arckhe-claude-watch/) — diagnóstico de estilo de um reel do Avatar, saída de uma execução real do `/watch`.
+**Exemplo real:** [`https://linnoff88-dev.github.io/arckhe-claude-watch/](https://linnoff88-dev.github.io/arckhe-claude-watch/) — diagnóstico de estilo de um reel do Avatar, saída de uma execução real do `/watch`.
 
 ## Orçamento de frames — por que importa
 
