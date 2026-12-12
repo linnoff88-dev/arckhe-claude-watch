@@ -4,7 +4,7 @@ Saída real do `/watch` rodado num reel do Instagram com o intent
 "estilo cinematográfico e linguagem de câmera".
 
 - **Link:** https://www.instagram.com/reels/DM1Gp85OYtD/
-- **Fonte:** re-edit vertical de footage de **Avatar (James Cameron / Wētā FX)** — provavelmente *Avatar: Fire and Ash* misturado com *The Way of Water* (clã das cinzas com pintura branca-e-vermelha, Na'vi, Pandora, "águas-vivas" voadoras, porta-aviões). Conta `cineprimecARCKHÉs` (página de cinema). O estilo é **do filme**, recortado num reel — não cinematografia original do autor do post.
+- **Fonte:** re-edit vertical de footage de **Avatar (James Cameron / Wētā FX)** — provavelmente *Avatar: Fire and Ash* misturado com *The Way of Water* (clã das cinzas com pintura branca-e-vermelha, Na'vi, Pandora, "águas-vivas" voadoras, porta-aviões). Conta `cineprimecinemas` (página de cinema). O estilo é **do filme**, recortado num reel — não cinematografia original do autor do post.
 - **Duração:** 02:30 · sem captions/transcript.
 
 ## Perfil editorial (medido pelo claude-watch)
